@@ -5,6 +5,9 @@ Since this date ( 2026-12-23 ), we have probably moved to a newer version of the
 
 The Discord webhook URL inside of `run2.sh` has been redacted due to website scrapers and bots looking across different sites including the one im hosting this archive on (GitHub), including Pastebin, GitHub, GitLab, JSFiddle, etc.
 
+## Ways to download the server
+You can either download the .tar.gz compressed file from MEGA [here](https://mega.nz/file/hYFl1TII#_uhGBKuhz2kqnCc2OwT6Tlv_Pq1TcLXpdbR-RyfsCWo), or you can just contact me or sum iunno
+
 ## Ways you can run the server yourself
 
 If you'd like to run the server yourself, choose any of the following options, but note that these are only ones that I am aware of, and there might be more out there.
@@ -29,5 +32,5 @@ If you'd like to run the server yourself, choose any of the following options, b
 	
 	Take note that they all need either headless ubuntu or some sort of headless UNIX-based operating system, since Windows is often bloated and sucks and it's stupid and they suck.
 
-## Why migrate?
-iunno
+## Why we migrated
+More mods mostly also it got kinda more optimized ? Iunno havent runned it yet
