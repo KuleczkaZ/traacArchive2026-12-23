@@ -5,6 +5,10 @@ Since this date ( 2026-12-23 ), we have probably moved to a newer version of the
 
 The Discord webhook URL inside of `run2.sh` has been redacted due to website scrapers and bots looking across different sites including the one im hosting this archive on (GitHub), including Pastebin, GitHub, GitLab, JSFiddle, etc.
 
+## How do I join the new server ?
+Modrinth client modpack w/o clientside only custom mods is in the repo !!
+Go download it. Now
+
 ## Ways to download the server
 You can either download the .tar.gz compressed file from MEGA [here](https://mega.nz/file/hYFl1TII#_uhGBKuhz2kqnCc2OwT6Tlv_Pq1TcLXpdbR-RyfsCWo), or you can just contact me or sum iunno
 
